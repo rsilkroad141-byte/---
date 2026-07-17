@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Disable image editing overlay/clicks when isEditingEnabled is false */
+.editing-disabled [class*="group/"],
+.editing-disabled [class*="cursor-pointer"] {
+  cursor: default !important;
+}
+
+/* Hide edit badges and upload prompts */
+.editing-disabled [class*="group-hover/"],
+.editing-disabled .absolute.top-2.right-2,
+.editing-disabled .absolute.top-4.left-4.bg-white\/80 {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Prevent pointer actions on drag-and-drop and upload targets */
+.editing-disabled [title*="לחץ להחלפת"],
+.editing-disabled [title*="לחץ להעלאת"],
+.editing-disabled [title*="גרור"] {
+  cursor: default !important;
+  pointer-events: none !important;
+}
+
+.editing-disabled input[type="file"] {
+  display: none !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "כלל הלוואות ומשכנתאות",
+  "description": "דף הבית הרשמי והאינטראקטיבי של כלל ביטוח ופיננסים להלוואות ומשכנתאות, כולל מחשבון אינטראקטיבי, שאלות ותשובות ופרטי יצירת קשר.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
